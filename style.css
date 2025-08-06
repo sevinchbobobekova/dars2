@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: #ccc;
+}
+
+.dasturchi {
+    background: #0f1c4d;
+    padding: 30px 0;
+    margin: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+}
+
+.dasturchi h1 {
+    font-size: 48px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.hayoti {
+    background: white;
+    padding: 30px 0;
+    margin: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: #000;
+}
+
+.dasturchi1 h1 {
+    color: green;
+    margin-bottom: 20px;
+}
+
+.green {
+    background: rgb(99, 237, 99);
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    color: #000;
+}
+
+.green .title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 900;
+    color: green;
+}
+
+.green div {
+    padding: 10px;
+    border-left: 2px solid blue;
+    margin: 15px 0;
+}
+
+.dasturchione {
+    border-left:2px solid  blue;
+    color: blue;
+
+}
+
+.red {
+    background: rgb(239, 203, 72);
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    color: black;
+}
+
+.red .title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 900;
+    color: red;
+}
+
+.red .div {
+    padding: 10px;
+    border-left: 2px solid blue;
+    margin: 15px 0;
+}
+
